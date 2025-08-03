@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Dr. Biolivia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a1c4fd);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+      font-family: 'Dancing Script', cursive;
+      color: white;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      position: relative;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .confetti {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Emoji_u1f389.svg/240px-Emoji_u1f389.svg.png') repeat;
+      opacity: 0.3;
+      animation: fall 15s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% { background-position: 0 -1000px; }
+      100% { background-position: 0 1000px; }
+    }
+
+    .balloons {
+      font-size: 48px;
+      margin: 10px 0;
+      animation: float 2s ease-in-out infinite alternate;
+      z-index: 1;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-15px); }
+    }
+
+    .title h1 {
+      font-size: 48px;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      z-index: 1;
+    }
+
+    .title h1 span {
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: floatIn 0.6s ease forwards;
+      animation-delay: var(--t);
+      color: var(--c);
+      text-shadow: 2px 2px 5px black;
+    }
+
+    @keyframes floatIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .anime-girl {
+      width: 220px;
+      margin-top: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="confetti"></div>
+
+  <div class="balloons">🎈🎉🎈🎉🎈</div>
+
+  <div class="title">
+    <h1>
+      <span style="--t: 0s; --c: #FFD700;">H</span>
+      <span style="--t: 0.2s; --c: #FF69B4;">a</span>
+      <span style="--t: 0.4s; --c: #00BFFF;">p</span>
+      <span style="--t: 0.6s; --c: #ADFF2F;">p</span>
+      <span style="--t: 0.8s; --c: #FF8C00;">y</span>
+    </h1>
+    <h1>
+      <span style="--t: 1s; --c: #FF69B4;">B</span>
+      <span style="--t: 1.2s; --c: #00FFFF;">i</span>
+      <span style="--t: 1.4s; --c: #FFD700;">r</span>
+      <span style="--t: 1.6s; --c: #ADFF2F;">t</span>
+      <span style="--t: 1.8s; --c: #FF6347;">h</span>
+      <span style="--t: 2s; --c: #BA55D3;">d</span>
+      <span style="--t: 2.2s; --c: #7FFFD4;">a</span>
+      <span style="--t: 2.4s; --c: #FF1493;">y</span>
+    </h1>
+    <h1>
+      <span style="--t: 3s; --c: #FFA500;">D</span>
+      <span style="--t: 3.2s; --c: #FF4500;">r</span>
+      <span style="--t: 3.4s; --c: #FFFFFF;">.</span>
+      <span style="--t: 3.6s; --c: #FFFFFF;">&nbsp;</span>
+      <span style="--t: 3.8s; --c: #00FF7F;">B</span>
+      <span style="--t: 4s; --c: #8A2BE2;">i</span>
+      <span style="--t: 4.2s; --c: #20B2AA;">o</span>
+      <span style="--t: 4.4s; --c: #DC143C;">l</span>
+      <span style="--t: 4.6s; --c: #DB7093;">i</span>
+      <span style="--t: 4.8s; --c: #1E90FF;">v</span>
+      <span style="--t: 5s; --c: #FFB6C1;">i</span>
+      <span style="--t: 5.2s; --c: #00FA9A;">a</span>
+    </h1>
+  </div>
+
+  <!-- Anime girl image -->
+  <img src="smiley_new.jpg" alt="Dr. Biolivia" class="anime-girl" />
+
+  <!-- Background birthday song -->
+  
+</body>
+</html>
